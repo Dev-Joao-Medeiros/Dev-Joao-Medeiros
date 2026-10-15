@@ -38,7 +38,10 @@ Graduando em Engenharia de Computação pela UFPA, com certificação AWS e OCI,
   <img width="130" alt="AWS Developer Associate" src="https://github.com/user-attachments/assets/98383a2c-9b1d-43fc-80b2-6e77056a8eb7" />
   &nbsp;&nbsp;
   <img width="130" alt="Certificação Adicional" src="https://github.com/user-attachments/assets/c151dd33-2900-4586-a278-5639cbe32c61" />
+  <img width="140" alt="674619843-e238277f-c190-46c1-bde5-b9e0bcade907" src="https://github.com/user-attachments/assets/4fb83092-c0ee-4d03-8c88-db1cda255ae6" />
 </div>
+
+
 
 <br>
 

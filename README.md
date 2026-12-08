@@ -2,7 +2,7 @@
 
 # Olá, eu sou o João Medeiros! 👋
 
-### Desenvolvedor Fullstack • Java (Spring Boot) & JavaScript (Next.js)
+### Desenvolvedor Fullstack • Java (Spring Boot) & JavaScript (Next.js) | IA Engineer • Python & RAG
 
 Graduando em Engenharia de Computação pela UFPA, com certificação AWS e OCI, foco em construir soluções robustas de ponta a ponta.
 
